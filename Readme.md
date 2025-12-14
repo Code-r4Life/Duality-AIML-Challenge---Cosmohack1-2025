@@ -139,48 +139,7 @@ Detected 4 objects:
 
 ---
 
-# 🚀 4. Testing the Model on the Full Test Set `predict2.py`
-Run the automated batch-testing script: `python predict2.py`
-
-This script:
-- Auto-detects the correct best.pt
-- Reads the test path from yolo_params.yaml
-- Runs inference on every image in test1/images
-- Saves outputs to:
-```
-predictions2/images/
-predictions2/labels/
-```
-Example output:
-```
-✓ 000000314.png: Detected 3 objects
-✓ 000000315.png: No objects detected
-.
-.
-.
-============================================================
-PREDICTION COMPLETE
-============================================================
-✓ Processed 300 image(s)
-✓ Annotated images saved in: predictions2/images
-✓ Labels saved in: predictions2/labels
-```
-
-If `RUN_VALIDATION = True`, the script automatically runs:
-
-`model.val(data=yolo_params.yaml, split="test")`
-
-This prints:
-- mAP50
-- mAP50-95
-- Precision
-- Recall
-- Confusion matrix
-
-
----
-
-# 📁 5. Project Structure
+# 📁 4. Project Structure
 ```
 ├── train.py
 ├── predict.py
@@ -197,7 +156,7 @@ This prints:
 
 ---
 
-# 📤 6. Expected Outputs & Interpretation
+# 📤 5. Expected Outputs & Interpretation
 Annotated Predictions (Images) saved to:
 ```
 predictions/images/
